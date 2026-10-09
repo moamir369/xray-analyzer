@@ -39,7 +39,7 @@ Explore your project's files and directories with a clear, hierarchical layout.
 
 Discover available commands and options using the built-in help menu.
 
-![XRAY CLI Help](https://raw.githubusercontent.com/moamir369/xray-analyzer/main/assets/help.png)
+![XRAY CLI Help](https://github.com/moamir369/xray-analyzer/blob/main/assets/help.png)
 
 ---
 
