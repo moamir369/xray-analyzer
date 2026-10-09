@@ -216,12 +216,20 @@ The information extracted depends on the language and the structure of the inspe
 
 ## 🗺️ Roadmap
 
-XRAY Project Analyzer is an evolving project. Potential future improvements include:
+XRAY Project Analyzer is an evolving project, and there is more to come! 🚀
 
-* More advanced project structure analysis
-* Support for additional languages and build systems
-* Improved dependency and entry-point detection
-* More detailed project reports
+Planned improvements for future releases include:
+
+* 🤖 **AI-Powered Analysis** — Integrate artificial intelligence to help developers better understand codebases and explore unfamiliar projects.
+* 🧠 **Intelligent Code Explanation** — Provide clearer explanations of code, functions, and project components using AI.
+* 🔍 **Advanced Project Analysis** — Improve project structure analysis and dependency detection.
+* 🌐 **Expanded Language Support** — Add support for more programming languages and build systems.
+* 📊 **Enhanced Reports** — Provide more detailed and insightful project analysis reports.
+
+These features are planned for future updates and are not yet available in the current release.
+
+Stay tuned for upcoming improvements! ✨
+
 
 ## 🤝 Feedback and Contributions
 
