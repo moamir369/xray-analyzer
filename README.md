@@ -1,4 +1,5 @@
-# 🔍 X-Ray Analyzer
+```markdown
+# 🔍 xray-analyzer
 
 <p align="center">
   <b>A CLI tool to inspect and understand software projects quickly.</b>
@@ -12,110 +13,90 @@
 
 ---
 
-Point **xray** at any project folder and it instantly detects the project type, identifies entry files, parses dependencies, and renders a visual overview — no need to dig through codebases manually.
+Point **xray** at any project folder and it detects the project type, finds entry files and dependencies, and gives you a quick overview — no need to dig through the codebase manually.
 
 ---
 
 ## 📸 Previews
 
-### 1. Project Overview & Quick Inspection
-Run `xray` to get an instant breakdown of project status, entry points, detected runtime, and configuration files:
+### 1. Overview Report
+Run `xray` to generate an immediate project summary showing status, project type, suggested run command, entry points, and dependency files:
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/moamir369/xray-analyzer/main/assets/overview.png" alt="X-Ray Overview" width="85%">
+  <img src="https://raw.githubusercontent.com/moamir369/xray-analyzer/main/assets/overview.png" alt="xray overview" width="85%">
 </p>
 
 ---
 
-### 2. Visual Directory Tree
-Run `xray --tree` to view a clean tree structure with custom file icons:
+### 2. Visual Project Tree
+Run `xray --tree` to render a clear visual folder layout:
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/moamir369/xray-analyzer/main/assets/tree.png" alt="X-Ray Tree View" width="85%">
+  <img src="https://raw.githubusercontent.com/moamir369/xray-analyzer/main/assets/tree.png" alt="xray tree" width="85%">
 </p>
 
 ---
 
-### 3. CLI Command Options
-Run `xray --help` to explore all available flags and capabilities:
+### 3. CLI Options & Help
+Run `xray --help` to see all available execution flags:
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/moamir369/xray-analyzer/main/assets/help.png" alt="X-Ray Help Screen" width="85%">
+  <img src="https://raw.githubusercontent.com/moamir369/xray-analyzer/main/assets/help.png" alt="xray help" width="85%">
 </p>
 
 ---
 
-## ✨ Features
+## ⚡ Installation
 
-- **Multi-Language Project Detection**: Detects Python, Node.js, Java, C/C++, and Rust setups.
-- **Entry Point Finder**: Automatically spots entry scripts (`main`, `app`, `index`, `server`, `cli`, `run`).
-- **Dependency Resolution**: Parses `requirements.txt`, `package.json`, `pyproject.toml`, `Cargo.toml`, `pom.xml`, and `CMakeLists.txt`.
-- **Interactive Tree & Stats**: Visual directory tree (`--tree`) with depth control (`--depth`) and extension filtering (`--only`).
-- **Deep File Inspector**: Inspect imports, functions, classes, and main conditions across 7 major languages using `--inspect`.
-- **Project Summary**: Plain-language AI-style summary via `--explain`.
-
----
-
-## 📦 Installation
-
-Install via `pip`:
+Install directly via `pip`:
 
 ```bash
 pip install xray-analyzer
+
 ```
 
-*Requires **Python 3.10+***
+**Requirements:** Python 3.10+
 
 ---
 
-## 🚀 Usage Guide
+## 🚀 Usage
 
-### General Overview
-Navigate into any codebase directory and run:
+Run inside (or point at) any project directory:
 
 ```bash
-xray
-```
+xray                             # overview report: type, status, run command
+xray --tree                      # visual project tree
+xray --tree --depth 2            # limit tree depth
+xray --tree --only .py           # filter tree by extension
+xray --stats                     # file counts by extension
+xray --explain                   # plain-language summary of the project
+xray --inspect path/to/file.py   # imports, functions, classes in one file
 
-Or target a specific path:
-```bash
-xray path/to/project
-```
-
-### Visual Tree Navigation
-```bash
-xray --tree                   # Show project directory tree
-xray --tree --depth 2         # Limit folder depth
-xray --tree --only .py        # Filter tree to show python files only
-```
-
-### Code Inspection & Analysis
-```bash
-xray --stats                  # Show file count breakdown by extension
-xray --explain                # Generate a plain-language project summary
-xray --inspect path/to/file.py # Deep scan imports, functions, and classes in a file
 ```
 
 ---
 
-## 🛠️ Supported Languages & Detection Matrix
+## 🔍 What it detects
 
-| Language | Entry Point Detection | Dependency Files | Code Inspection (`--inspect`) |
-| :--- | :--- | :--- | :--- |
-| **Python** | `main.py`, `app.py`, `cli.py` | `requirements.txt`, `pyproject.toml` | `if __name__ == "__main__":` |
-| **Node.js** | `index.js`, `server.js` | `package.json` | `require.main === module` |
-| **Java** | `Main.java`, `App.java` | `pom.xml`, `build.gradle` | `public static void main` |
-| **C / C++** | `main.c`, `main.cpp` | `CMakeLists.txt`, `Makefile` | `int main()` |
-| **Rust** | `main.rs`, `lib.rs` | `Cargo.toml` | `fn main()` |
+* **Project type:** Python, Node.js, Java, C/C++, Rust
+* **Entry files:** Files matching common patterns (`main`, `app`, `index`, `server`, `cli`, `run`)
+* **Dependencies:** `requirements.txt`, `package.json`, `pyproject.toml`, `pom.xml`, `Cargo.toml`, `CMakeLists.txt`
+* **Suggested run command:** Automatically generated based on the detected project type
+
+### File Inspection (`--inspect`)
+
+`--inspect` supports **Python**, **JavaScript**, **TypeScript**, **Java**, **C**, **C++**, and **Rust** — extracting imports, functions/methods, classes (or their closest equivalent per language), and whether the file has a recognizable entry point:
+
+* `if __name__ == "__main__":` in Python
+* `public static void main` in Java
+* `int main()` in C/C++
+* `fn main()` in Rust
+* `require.main === module` in Node.js
 
 ---
 
 ## 📄 License
 
-Distributed under the **MIT License**. See `LICENSE` for details.
+Distributed under the **MIT** License.
 
 ---
-
-<p align="center">
-  Developed by <a href="https://github.com/moamir369">Muhammet Emir Hallek</a>
-</p>
