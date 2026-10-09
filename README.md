@@ -8,7 +8,7 @@ Instead of manually searching through folders and source files, use `xray` to ge
 
 [![PyPI Version](https://img.shields.io/pypi/v/xray-analyzer?color=00D2FF\&style=for-the-badge)](https://pypi.org/project/xray-analyzer/)
 [![Python Versions](https://img.shields.io/pypi/pyversions/xray-analyzer?style=for-the-badge)](https://pypi.org/project/xray-analyzer/)
-[![License: MIT](https://img.shields.io/github/license/moamir369/xray-analyzer?color=orange\&style=for-the-badge)](https://github.com/moamir369/xray-analyzer/blob/main/LICENSE)
+[![License: MIT](https://img.shields.io/pypi/l/xray-analyzer?style=for-the-badge)](https://pypi.org/project/xray-analyzer/)
 
 ---
 
