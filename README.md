@@ -1,4 +1,4 @@
-```markdown
+
 # 🔍 xray-analyzer
 
 <p align="center">
