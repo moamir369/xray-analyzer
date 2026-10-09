@@ -27,7 +27,7 @@ Instead of manually searching through folders and source files, use `xray` to ge
 
 Get an immediate summary of a project's structure and detected information.
 
-![XRAY Project Overview](https://raw.githubusercontent.com/moamir369/xray-analyzer/main/assets/overview.png)
+![XRAY Project Overview](https://raw.githubusercontent.com/moamir369/xray-analyzer/assets/overview.png)
 
 ### 2. Visual Project Tree
 
